@@ -327,7 +327,6 @@ Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec
 - **Jaqui Salinas — Modelos** — Modelaje y marketing en movimiento: https://jaque-salinas.github.io/jaquisalinasmodelos.github.io/
 - **Jaqui Salinas — OnlyFans (18+)** — Contenido exclusivo, solo para adultos: https://jaque-salinas.github.io/jaquisalinasof.github.io/ (el enlace directo a OnlyFans está pendiente de confirmar)
 - **Jaqui Running Club** — Carreras 5K cada mes. Día, horario y punto de encuentro por confirmar por WhatsApp: https://jaque-salinas.github.io/jaquirunningclub.github.io/
-- **Keysi — Página personal** — https://jaque-salinas.github.io/keysi.github.io/
 - **Mi bio / índice** — https://jaque-salinas.github.io/
 - **Todos mis repositorios públicos** — https://github.com/jaque-salinas?tab=repositories
 
