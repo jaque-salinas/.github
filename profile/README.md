@@ -1,4 +1,65 @@
 <p align="center">
+  <img src="https://github.com/jaque-salinas.png" alt="Jaqui Salinas" width="180" />
+</p>
+
+<h1 align="center">✦ JAQUI SALINAS ✦</h1>
+
+<p align="center"><strong>Jaqueline Salinas Zarate</strong> · Puebla, México</p>
+
+<p align="center"><em>“Soy dueña de mi historia, de mi cuerpo y de mis sueños.”</em></p>
+
+<p align="center">
+  <a href="https://wa.me/522221169215"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:jaqueline.salinas.seguros@gmail.com"><img src="https://img.shields.io/badge/Email-ff2d95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.tiktok.com/@jaquesalinaszarat"><img src="https://img.shields.io/badge/TikTok-00f0ff?style=for-the-badge&logo=tiktok&logoColor=black" alt="TikTok" /></a>
+  <a href="https://jaque-salinas.github.io/"><img src="https://img.shields.io/badge/Web-jaque--salinas.github.io-0a0a14?style=for-the-badge&logo=githubpages&logoColor=00f0ff" alt="Web" /></a>
+</p>
+
+```text
+jaqui@salinas:~$ neofetch
+OS: Puebla, MX
+Host: Jaqui Salinas
+Kernel: Terapeuta · Seguros · Modelo · Running
+Shell: Cyberpunk / Neón
+DE: Turquesa #00f0ff · Rosa #ff2d95 · Morado sobre negro #0a0a14
+Motto: Mujer segura, elegante y con propósito
+status: [ ACCESS GRANTED ]
+```
+
+Soy **Jaqueline Salinas Zarate**, conocida como **Jaqui Salinas**. Terapeuta, asesora de seguros, modelo y corredora en Puebla, México.
+
+> **Manifiesto:** *Mujer segura, elegante y con propósito. Cuerpo, mente y patrimonio en las mejores manos. Cinco mundos, una sola mujer.*
+
+Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec Girl Studio, Puebla MX · estilo cyberpunk neón: turquesa `#00f0ff`, rosa `#ff2d95`, morado sobre negro `#0a0a14`.
+
+### Mis páginas públicas
+
+- **Jaqui Salinas — Terapeuta** — Psicología, desarrollo personal, terapia individual, de pareja y familiar: https://jaque-salinas.github.io/jaquisalinasterapeuta.github.io/
+- **Jaqui Salinas — Seguros** — Auto, retiro, gastos médicos, vida y segubecas: https://jaque-salinas.github.io/jaquisalinasseguros.github.io/
+- **Jaqui Salinas — Modelos** — Modelaje y marketing en movimiento: https://jaque-salinas.github.io/jaquisalinasmodelos.github.io/
+- **Jaqui Salinas — OnlyFans (18+)** — Contenido exclusivo, solo para adultos: https://jaque-salinas.github.io/jaquisalinasof.github.io/ (el enlace directo a OnlyFans está pendiente de confirmar)
+- **Jaqui Running Club** — Carreras 5K cada mes. Día, horario y punto de encuentro por confirmar por WhatsApp: https://jaque-salinas.github.io/jaquirunningclub.github.io/
+- **Jaqui Salinas — Página personal** — Mi página personal, con mis cinco mundos: https://jaque-salinas.github.io/jaquisalinas-personal/
+- **Mi bio / índice** — https://jaque-salinas.github.io/
+- **Todos mis repositorios públicos** — https://github.com/jaque-salinas?tab=repositories
+
+### Páginas amigas
+
+- **[@tec-girl](https://github.com/tec-girl)** — Tec Girl, Hacker Web Designer — https://tec-girl.github.io/
+- **[@frankjunker87-arch](https://github.com/frankjunker87-arch)** — Frank Junker — https://frankjunker87-arch.github.io/
+- **[@psehgaft](https://github.com/psehgaft)** — Heber Romero Téllez, Architect @ Red Hat — https://psehgaft.org
+
+### Contacto
+
+- WhatsApp: +52 222 116 9215 — https://wa.me/522221169215
+- Correo: jaqueline.salinas.seguros@gmail.com
+- TikTok: @jaquesalinaszarat
+- Oficina: Torre Inxignia, Atlixcáyotl 2210, Puebla, México
+- GitHub: https://github.com/jaque-salinas
+
+---
+
+<p align="center">
   <img src="./assets/open-industries-logo.png" alt="Open Industries logo" width="220" />
 </p>
 
@@ -303,42 +364,3 @@ Unless otherwise indicated in an individual repository, source code and document
 - [@tec-girl](https://github.com/tec-girl) — contributor
 
 ---
-
-## Jaqueline Salinas Zarate — Jaqui Salinas
-
-```text
-jaqui@salinas:~$ neofetch
-OS: Puebla, MX
-Host: Jaqui Salinas
-Kernel: Terapeuta · Seguros · Modelo · Running
-Shell: Cyberpunk / Neón
-DE: Turquesa · Rosa · Morado sobre negro
-status: [ ACCESS GRANTED ]
-```
-
-Soy **Jaqueline Salinas Zarate**, conocida como **Jaqui Salinas**. Terapeuta, asesora de seguros, modelo y corredora en Puebla, México.
-
-Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec Girl Studio, Puebla MX.
-
-### Mis páginas públicas
-
-- **Jaqui Salinas — Terapeuta** — Psicología, desarrollo personal, terapia individual, de pareja y familiar: https://jaque-salinas.github.io/jaquisalinasterapeuta.github.io/
-- **Jaqui Salinas — Seguros** — Auto, retiro, gastos médicos, vida y segubecas: https://jaque-salinas.github.io/jaquisalinasseguros.github.io/
-- **Jaqui Salinas — Modelos** — Modelaje y marketing en movimiento: https://jaque-salinas.github.io/jaquisalinasmodelos.github.io/
-- **Jaqui Salinas — OnlyFans (18+)** — Contenido exclusivo, solo para adultos: https://jaque-salinas.github.io/jaquisalinasof.github.io/ (el enlace directo a OnlyFans está pendiente de confirmar)
-- **Jaqui Running Club** — Carreras 5K cada mes. Día, horario y punto de encuentro por confirmar por WhatsApp: https://jaque-salinas.github.io/jaquirunningclub.github.io/
-- **Mi bio / índice** — https://jaque-salinas.github.io/
-- **Todos mis repositorios públicos** — https://github.com/jaque-salinas?tab=repositories
-
-### Páginas amigas
-
-- **[@tec-girl](https://github.com/tec-girl)** — Tec Girl, Hacker Web Designer — https://tec-girl.github.io/
-- **[@frankjunker87-arch](https://github.com/frankjunker87-arch)** — Frank Junker — https://frankjunker87-arch.github.io/
-- **[@psehgaft](https://github.com/psehgaft)** — Heber Romero Téllez, Architect @ Red Hat — https://psehgaft.org
-
-### Contacto
-
-- WhatsApp: +52 222 116 9215 — https://wa.me/522221169215
-- Correo: jaqueline.salinas.seguros@gmail.com
-- TikTok: @jaquesalinaszarat
-- GitHub: https://github.com/jaque-salinas
