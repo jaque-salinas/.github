@@ -301,3 +301,45 @@ Unless otherwise indicated in an individual repository, source code and document
 - [@san985tos](https://github.com/san985tos) — contributor
 - [@frankjunker87-arch](https://github.com/frankjunker87-arch) — contributor
 - [@tec-girl](https://github.com/tec-girl) — contributor
+
+---
+
+## Jaqueline Salinas Zarate — Jaqui Salinas
+
+```text
+jaqui@salinas:~$ neofetch
+OS: Puebla, MX
+Host: Jaqui Salinas
+Kernel: Terapeuta · Seguros · Modelo · Running
+Shell: Cyberpunk / Neón
+DE: Turquesa · Rosa · Morado sobre negro
+status: [ ACCESS GRANTED ]
+```
+
+Soy **Jaqueline Salinas Zarate**, conocida como **Jaqui Salinas**. Terapeuta, asesora de seguros, modelo y corredora en Puebla, México.
+
+Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec Girl Studio, Puebla MX.
+
+### Mis páginas públicas
+
+- **Jaqui Salinas — Terapeuta** — Psicología, desarrollo personal, terapia individual, de pareja y familiar: https://jaque-salinas.github.io/jaquisalinasterapeuta.github.io/
+- **Jaqui Salinas — Seguros** — Auto, retiro, gastos médicos, vida y segubecas: https://jaque-salinas.github.io/jaquisalinasseguros.github.io/
+- **Jaqui Salinas — Modelos** — Modelaje y marketing en movimiento: https://jaque-salinas.github.io/jaquisalinasmodelos.github.io/
+- **Jaqui Salinas — OnlyFans (18+)** — Contenido exclusivo, solo para adultos: https://jaque-salinas.github.io/jaquisalinasof.github.io/ (el enlace directo a OnlyFans está pendiente de confirmar)
+- **Jaqui Running Club** — Carreras 5K cada mes. Día, horario y punto de encuentro por confirmar por WhatsApp: https://jaque-salinas.github.io/jaquirunningclub.github.io/
+- **Keysi — Página personal** — https://jaque-salinas.github.io/keysi.github.io/
+- **Mi bio / índice** — https://jaque-salinas.github.io/
+- **Todos mis repositorios públicos** — https://github.com/jaque-salinas?tab=repositories
+
+### Páginas amigas
+
+- **[@tec-girl](https://github.com/tec-girl)** — Tec Girl, Hacker Web Designer — https://tec-girl.github.io/
+- **[@frankjunker87-arch](https://github.com/frankjunker87-arch)** — Frank Junker — https://frankjunker87-arch.github.io/
+- **[@psehgaft](https://github.com/psehgaft)** — Heber Romero Téllez, Architect @ Red Hat — https://psehgaft.org
+
+### Contacto
+
+- WhatsApp: +52 222 116 9215 — https://wa.me/522221169215
+- Correo: jaqueline.salinas.seguros@gmail.com
+- TikTok: @jaquesalinaszarat
+- GitHub: https://github.com/jaque-salinas
