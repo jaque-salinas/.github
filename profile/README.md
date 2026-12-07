@@ -28,7 +28,7 @@ status: [ ACCESS GRANTED ]
 
 Soy **Jaqueline Salinas Zarate**, conocida como **Jaqui Salinas**. Terapeuta, asesora de seguros, modelo y corredora en Puebla, México.
 
-> **Manifiesto:** *Mujer segura, elegante y con propósito. Cuerpo, mente y patrimonio en las mejores manos. Cinco mundos, una sola mujer.*
+> **Manifiesto:** *Mujer segura, elegante y con propósito. Cuerpo, mente y patrimonio en las mejores manos. Cuatro mundos, una sola mujer.*
 
 Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec Girl Studio, Puebla MX · estilo cyberpunk neón: turquesa `#00f0ff`, rosa `#ff2d95`, morado sobre negro `#0a0a14`.
 
@@ -37,7 +37,6 @@ Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec
 - **Jaqui Salinas — Terapeuta** — Psicología, desarrollo personal, terapia individual, de pareja y familiar: https://jaque-salinas.github.io/jaquisalinasterapeuta.github.io/
 - **Jaqui Salinas — Seguros** — Auto, retiro, gastos médicos, vida y segubecas: https://jaque-salinas.github.io/jaquisalinasseguros.github.io/
 - **Jaqui Salinas — Modelos** — Modelaje y marketing en movimiento: https://jaque-salinas.github.io/jaquisalinasmodelos.github.io/
-- **Jaqui Salinas — OnlyFans (18+)** — Contenido exclusivo, solo para adultos: https://jaque-salinas.github.io/jaquisalinasof.github.io/ (el enlace directo a OnlyFans está pendiente de confirmar)
 - **Jaqui Running Club** — Carreras 5K cada mes. Día, horario y punto de encuentro por confirmar por WhatsApp: https://jaque-salinas.github.io/jaquirunningclub.github.io/
 - **Jaqui Salinas — Página personal** — Mi página personal, con mis cinco mundos: https://jaque-salinas.github.io/jaquisalinas-personal/
 - **Mi bio / índice** — https://jaque-salinas.github.io/
