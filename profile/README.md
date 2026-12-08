@@ -8,6 +8,15 @@
 
 <p align="center"><em>“Soy dueña de mi historia, de mi cuerpo y de mis sueños.”</em></p>
 
+## ✉️ Mi carta de presentación
+
+Hola, soy **Jaqui Salinas** — Jaqueline Salinas Zarate, de Puebla, México. Mujer segura, elegante y con propósito, y eso es lo que pongo en todo lo que hago.
+
+Soy **terapeuta**: acompaño a personas, parejas y familias a sanar, conocerse y crecer, con escucha, claridad y sin juicios. Soy **asesora de seguros**: cuido lo que más quieres — tu auto, tu retiro, tus gastos médicos, tu vida y el futuro de tus hijos — con asesoría personal y honesta. Soy **modelo**: presencia, actitud y marca personal frente a la cámara y en pasarela. Y corro: fundé el **Jaqui Running Club**, donde cada mes corremos una 5K juntas, para todos los niveles.
+
+Si buscas a alguien que te escuche, te proteja y te inspire a moverte, estás en el lugar correcto. Escríbeme por WhatsApp y platicamos — yo te atiendo personalmente.
+
+
 - 👋 Hola, soy **Jaqui Salinas** — terapeuta, asesora en seguros, modelo y corredora, cuidando cuerpo, mente y patrimonio en Puebla, México ✨
 - 💬 Pronouns: ella / her
 - 💌 How to reach me: por WhatsApp, correo o TikTok — abajo tienes todos mis contactos
@@ -15,9 +24,10 @@
 <p align="center">
   <a href="https://jaque-salinas.github.io/jaquisalinasterapeuta"><img src="https://img.shields.io/badge/Terapeuta-00f0ff?style=for-the-badge&logoColor=black" alt="Terapeuta" /></a>
   <a href="https://jaque-salinas.github.io/jaquisalinasseguros"><img src="https://img.shields.io/badge/Seguros-ff2d95?style=for-the-badge&logoColor=white" alt="Seguros" /></a>
-  <a href="https://jaque-salinas.github.io/jaquisalinasmodelos"><img src="https://img.shields.io/badge/Modelos-a855f7?style=for-the-badge&logoColor=white" alt="Modelos" /></a>
-  <a href="https://jaque-salinas.github.io/jaquirunningclub"><img src="https://img.shields.io/badge/Running%205K-d4ff00?style=for-the-badge&logoColor=black" alt="Running Club" /></a>
-  <a href="https://jaque-salinas.github.io/jaquisalinas-personal/"><img src="https://img.shields.io/badge/Personal-c9a96a?style=for-the-badge&logoColor=black" alt="Página personal" /></a>
+  <a href="https://jaque-salinas.github.io/jaquisalinasmodelos"><img src="https://img.shields.io/badge/Modelos-d98a9e?style=for-the-badge&logoColor=white" alt="Modelos" /></a>
+  <a href="https://jaque-salinas.github.io/jaquisalinasof"><img src="https://img.shields.io/badge/OnlyFans-00AFF0?style=for-the-badge&logoColor=white" alt="OnlyFans" /></a>
+  <a href="https://jaque-salinas.github.io/jaquirunningclub"><img src="https://img.shields.io/badge/Running%205K-E4007C?style=for-the-badge&logoColor=black" alt="Running Club" /></a>
+  <a href="https://jaque-salinas.github.io/jaquisalinas-personal/"><img src="https://img.shields.io/badge/Personal-0fb5a8?style=for-the-badge&logoColor=black" alt="Página personal" /></a>
   <a href="https://jaque-salinas.github.io/"><img src="https://img.shields.io/badge/Hub-jaque--salinas.github.io-0a0a14?style=for-the-badge&logoColor=00f0ff" alt="Hub" /></a>
 </p>
 
@@ -37,7 +47,7 @@ Host: Jaqui Salinas — Puebla, México
 Kernel: Terapeuta · Seguros · Modelo · Running
 Uptime: Cuidando cuerpo, mente y patrimonio
 Shell: Elegante / Sexy / Segura
-DE: Negro / Marfil / Dorado
+DE: Negro / Rojo sensual #e10600 · Turquesa #0fb5a8
 WM: Mirada segura — diseño con propósito
 CPU: Energía y disciplina
 GPU: Brillo propio ✨
@@ -48,15 +58,16 @@ status: [ ACCESS GRANTED ]</pre>
 
 Soy **Jaqueline Salinas Zarate**, conocida como **Jaqui Salinas**. Terapeuta, asesora de seguros, modelo y corredora en Puebla, México.
 
-> **Manifiesto:** *Mujer segura, elegante y con propósito. Cuerpo, mente y patrimonio en las mejores manos. Cuatro mundos, una sola mujer.*
+> **Manifiesto:** *Mujer segura, elegante y con propósito. Cuerpo, mente y patrimonio en las mejores manos. Cinco mundos, una sola mujer.*
 
-Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec Girl Studio, Puebla MX · estilo cyberpunk neón: turquesa `#00f0ff`, rosa `#ff2d95`, morado sobre negro `#0a0a14`.
+Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec Girl Studio, Puebla MX.
 
 ### Mis páginas públicas
 
 - **Jaqui Salinas — Terapeuta** — Psicología, desarrollo personal, terapia individual, de pareja y familiar: https://jaque-salinas.github.io/jaquisalinasterapeuta
 - **Jaqui Salinas — Seguros** — Auto, retiro, gastos médicos, vida y segubecas: https://jaque-salinas.github.io/jaquisalinasseguros
 - **Jaqui Salinas — Modelos** — Modelaje y marketing en movimiento: https://jaque-salinas.github.io/jaquisalinasmodelos
+- **Jaqui Salinas — OnlyFans** — Contenido exclusivo 18+: https://jaque-salinas.github.io/jaquisalinasof
 - **Jaqui Running Club** — Carreras 5K cada mes. Día, horario y punto de encuentro por confirmar por WhatsApp: https://jaque-salinas.github.io/jaquirunningclub
 - **Jaqui Salinas — Página personal** — Mi página personal, con mis cinco mundos: https://jaque-salinas.github.io/jaquisalinas-personal/
 - **Mi bio / índice** — https://jaque-salinas.github.io/
