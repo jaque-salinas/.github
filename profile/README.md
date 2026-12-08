@@ -62,15 +62,39 @@ Soy **Jaqueline Salinas Zarate**, conocida como **Jaqui Salinas**. Terapeuta, as
 
 Diseño inspirado en [Tec Girl, mi mentora](https://github.com/tec-girl) — Tec Girl Studio, Puebla MX.
 
-### Mis páginas públicas
+### 💼 Mis negocios — cada uno con su propio toque
 
-- **Jaqui Salinas — Terapeuta** — Psicología, desarrollo personal, terapia individual, de pareja y familiar: https://jaque-salinas.github.io/jaquisalinasterapeuta
-- **Jaqui Salinas — Seguros** — Auto, retiro, gastos médicos, vida y segubecas: https://jaque-salinas.github.io/jaquisalinasseguros
-- **Jaqui Salinas — Modelos** — Modelaje y marketing en movimiento: https://jaque-salinas.github.io/jaquisalinasmodelos
-- **Jaqui Salinas — OnlyFans** — Contenido exclusivo 18+: https://jaque-salinas.github.io/jaquisalinasof
-- **Jaqui Running Club** — Carreras 5K cada mes. Día, horario y punto de encuentro por confirmar por WhatsApp: https://jaque-salinas.github.io/jaquirunningclub
-- **Jaqui Salinas — Página personal** — Mi página personal, con mis cinco mundos: https://jaque-salinas.github.io/jaquisalinas-personal/
-- **Mi bio / índice** — https://jaque-salinas.github.io/
+| Negocio | Toque | Qué encuentras |
+| --- | --- | --- |
+| 💆‍♀️ **Terapeuta** | Calma · escucha · sanar | Terapia individual, de pareja y familiar, psicología y desarrollo personal |
+| 🛡️ **Seguros** | Confianza · protección | Auto, retiro, gastos médicos, vida y segubecas, con asesoría personal |
+| 👠 **Modelos** | Pasarela · Paris Fashion Week · tonos pastel | Modelaje, editorial, sesiones y marca personal |
+| 🔥 **OnlyFans** | Sensual · sexy · rojo | Contenido exclusivo 18+ |
+| 🏃‍♀️ **Running Club** | Deporte · rosa mexicano | Carreras 5K cada mes y Santa 5K navideña, para todos los niveles |
+| ✨ **Página personal** | Turquesa · segura · tranquila | Mis cinco mundos en un solo lugar |
+| ❤️ **Hub / bio** | Rojo · sensual · elegante | Mi índice central con todas mis páginas públicas |
+
+#### 💆‍♀️ Jaqui Salinas — Terapeuta
+Psicología y desarrollo personal: terapia individual, de pareja y familiar. Un espacio seguro para sanar, conocerte y crecer — https://jaque-salinas.github.io/jaquisalinasterapeuta
+
+#### 🛡️ Jaqui Salinas — Seguros
+Auto, retiro, gastos médicos, vida y segubecas. Asesoría personal por WhatsApp, clara y honesta, para cuidar lo que más quieres — https://jaque-salinas.github.io/jaquisalinasseguros
+
+#### 👠 Jaqui Salinas — Modelos
+Modelaje y marketing en movimiento: sesiones de foto, pasarela y editorial, con estilo Paris Fashion Week en tonos pastel — https://jaque-salinas.github.io/jaquisalinasmodelos
+
+#### 🔥 Jaqui Salinas — OnlyFans
+Contenido exclusivo 18+, con elegancia y seguridad — https://jaque-salinas.github.io/jaquisalinasof
+
+#### 🏃‍♀️ Jaqui Running Club
+Carreras 5K cada mes en Puebla, para todos los niveles: corre, trota o camina. Y la Santa 5K navideña, vestidas de Santa. Día, horario y punto de encuentro por confirmar por WhatsApp — https://jaque-salinas.github.io/jaquirunningclub
+
+#### ✨ Jaqui Salinas — Página personal
+Mi página personal, con mis cinco mundos: Terapeuta, Seguros, Modelos, Running 5K y OnlyFans 18+ — https://jaque-salinas.github.io/jaquisalinas-personal/
+
+#### ❤️ Mi bio / índice
+Mi página central, en tonos rojos, sensuales y elegantes, con todas mis páginas públicas — https://jaque-salinas.github.io/
+
 - **Todos mis repositorios públicos** — https://github.com/jaque-salinas?tab=repositories
 
 ### Mis fotos
